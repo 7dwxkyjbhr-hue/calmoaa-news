@@ -1,52 +1,192 @@
 [
   {
-    "source": "LegiScan Search Feed - (CA) Status:introduced AND \"veteran Benefits\" Search",
-    "title": "No Bills Found",
-    "link": "https://legiscan.com/?utm_campaign=nbf&guid=6I8u74GtYe1MGRcI9QqsSL",
-    "published": "2026-12-02T09:36:31Z",
-    "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=6I8u74GtYe1MGRcI9QqsSL\">LegiScan</a> to obtain updated and current session information."
-  },
-  {
     "source": "LegiScan Search Feed - (CA) Status:introduced AND \"California State Guard\" Search",
     "title": "No Bills Found",
     "link": "https://legiscan.com/?utm_campaign=nbf&guid=5E1Vo8aCIYFc7GKhCeYnMi",
-    "published": "2026-12-02T09:36:31Z",
+    "published": "2026-12-03T13:59:17Z",
     "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=5E1Vo8aCIYFc7GKhCeYnMi\">LegiScan</a> to obtain updated and current session information."
   },
   {
     "source": "LegiScan Search Feed - (CA) Status:introduced AND \"veteran Resource Center\" Search",
     "title": "No Bills Found",
     "link": "https://legiscan.com/?utm_campaign=nbf&guid=3eeK061Zw5lG0eCqHFpCqX",
-    "published": "2026-12-02T09:36:30Z",
+    "published": "2026-12-03T13:59:16Z",
     "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=3eeK061Zw5lG0eCqHFpCqX\">LegiScan</a> to obtain updated and current session information."
+  },
+  {
+    "source": "U.S. Dept. of Veterans Affairs",
+    "title": "National Cemetery Administration Overview 11.17.2026",
+    "link": "https://www.youtube.com/watch?v=ltxfoS1_rZ0",
+    "published": "2026-12-03T13:00:28Z",
+    "summary": "This outreach webinar provides VA Center for Faith partners with information and resources from the National Cemetery Administration. This webinar will provide an overview of VA’s National Cemetery Administration and its mission to honor eligible Veterans, servicemembers, and family members through burial and memorial benefits. It will explain eligibility, advance burial planning, available memorial benefits, and efforts to expand access through national, state, territorial, and tribal Veterans cemeteries. It also explores how the Veterans Legacy Memorial and Veterans Legacy Program extend this mission by preserving Veterans’ stories and helping families and communities honor their service. This presentation is open to Veterans, their families, their beneficiaries, and the general public."
+  },
+  {
+    "source": "CalMatters",
+    "title": "When California officials screw up, the state suffers painful, costly consequences",
+    "link": "https://calmatters.org/commentary/dan-walters/2026/12/california-officials-screw-ups-consequences/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "published": "2026-12-03T13:00:00Z",
+    "summary": "<figure><img alt=\"A black charred staircase and an arched doorway remain standing one of amongst rubble of what used to be home overlooking the ocean.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/06/010925_PalisadesFire-After_TS_CM_45.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>Examples of costly failures are the L.A. fires and aftermath, the Oroville Dam threat,   unemployment payout scandals and COVID-era job losses."
+  },
+  {
+    "source": "CalMatters",
+    "title": "California is offering a new grade for its youngest learners. Who’s teaching it?",
+    "link": "https://calmatters.org/education/k-12-education/2026/12/transitional-kindergarten-california-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "published": "2026-12-03T13:00:00Z",
+    "summary": "<figure><img alt=\"A teacher squats down next to an elementary-aged student who wears an orange construction hat while playing inside a classroom.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/081125_TK-Class-Concord_LA_CM_18.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>Aspiring teachers enrolled in a new program learn to meet the unique developmental needs of the youngest students, ease kids’ transition into school and lay the foundation for educational success."
+  },
+  {
+    "source": "CalMatters",
+    "title": "California skipped tribal consultation on a climate rule. Its fix leaves some out",
+    "link": "https://calmatters.org/environment/2026/12/tribal-power-line-subsidy-california/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "published": "2026-12-03T13:00:00Z",
+    "summary": "<figure><img alt=\"The sun sets behind a row of electric towers on agricultural fields.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/072126_Powerlines_LV_CM_09.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>One tribe paid $120,777 to bring power to a medical building. A vote Thursday could restore the subsidy, but not for projects already built."
+  },
+  {
+    "source": "CalMatters",
+    "title": "Should LAs’ new mayor-elect keep her pledge to push out the police chief?",
+    "link": "https://calmatters.org/commentary/2026/12/los-angeles-police-chief-new-mayor/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "published": "2026-12-03T13:00:00Z",
+    "summary": "<figure><img alt=\"A person wearing a navy blue suit and blue tie looks off to the right with a serious expression. The United States, California and Los Angeles city flags stand in the background.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/100424-Jim-McDonnell-AP-CM-01.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>With crime at historic lows and the Olympics coming, it's a risky move to fire Los Angeles' police chief over immigration enforcement issues."
+  },
+  {
+    "source": "LegiScan Search Feed - (CA) Status:introduced AND \"veteran Benefits\" Search",
+    "title": "No Bills Found",
+    "link": "https://legiscan.com/?utm_campaign=nbf&guid=6I8u74GtYe1MGRcI9QqsSL",
+    "published": "2026-12-03T12:58:36Z",
+    "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=6I8u74GtYe1MGRcI9QqsSL\">LegiScan</a> to obtain updated and current session information."
   },
   {
     "source": "LegiScan Search Feed - (CA) Status:introduced AND \"military Spouse\" Search",
     "title": "No Bills Found",
     "link": "https://legiscan.com/?utm_campaign=nbf&guid=2qHkOhYE8AnHBUup53T3Kw",
-    "published": "2026-12-02T09:36:30Z",
+    "published": "2026-12-03T12:58:27Z",
     "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=2qHkOhYE8AnHBUup53T3Kw\">LegiScan</a> to obtain updated and current session information."
   },
   {
-    "source": "California Globe",
-    "title": "Volume of Daily Journal Letters Submitted by Bill Authors – 2026 Update",
-    "link": "https://californiaglobe.com/articles/volume-of-daily-journal-letters-submitted-by-bill-authors-2026-update/",
-    "published": "2026-12-02T03:26:25Z",
-    "summary": "California legislators clarify their bills and express their intent behind their legislation"
-  },
-  {
-    "source": "California Globe",
-    "title": "2026 Letters to the Senate Daily Journal",
-    "link": "https://californiaglobe.com/articles/2026-letters-to-the-senate-daily-journal/",
-    "published": "2026-12-02T03:15:49Z",
-    "summary": "Legislators submit letters to the Senate Daily Journal expressing their intent behind their legislation or to clarify a provision contained in their bill"
-  },
-  {
     "source": "CalMatters",
-    "title": "Newsom plans executive order to fast-track AI safety laws — before they pass",
-    "link": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-    "published": "2026-12-02T01:17:09Z",
-    "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/09/091026_Newsom-Kids-Tech_AHK_CM_26.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>Gov. Gavin Newsom said he plans to highlight new AI safety bills in an executive order next week, following an 85-page report his administration issued last month. He said it would allow state agencies to “hit the ground running” with beefing up AI regulation."
+    "title": "Viral moments in ICE’s California surge capture conflicts between protesters, agents",
+    "link": "https://calmatters.org/justice/2026/12/ice-viral-moments-use-of-force/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+    "published": "2026-12-03T01:23:40Z",
+    "summary": "<figure><img alt=\"Two side-by-side images show federal immigration officers detaining people near vehicles. On the left, officers restrain a person wearing a UC Davis sweatshirt. On the right, officers handcuff a person on the ground as another person stands nearby with their mouth open.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/111726-Modesto-ICE-CM.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>California officials are calling for investigations into immigration agents after several incidents showed officers using force against protesters and detainees during a period of heightened enforcement."
+  },
+  {
+    "source": "California Globe",
+    "title": "Democrats Cancel John Wayne, Elevate Harry Reid: The Airport Naming Double Standard",
+    "link": "https://californiaglobe.com/fl/democrats-cancel-john-wayne-elevate-harry-reid-the-airport-naming-double-standard/",
+    "published": "2026-12-03T00:50:01Z",
+    "summary": "Orange County’s Democratic supervisors erase an icon while the party’s own past on race gets a pass"
+  },
+  {
+    "source": "Governor of California",
+    "title": "Governor Newsom proclaims state of emergency to support recovery in Los Angeles and Ventura counties as more storms approach",
+    "link": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
+    "published": "2026-12-03T00:46:30Z",
+    "summary": "<img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-proclaims-state-of-emergency-to-support-recovery-in-Los-Angeles-and-Ventura-counties-as-more-storms-approach-SEO-GFX-150x150.png\" width=\"150\" />\n<p><a href=\"https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/\" rel=\"nofollow\">Source</a></p>"
+  },
+  {
+    "source": "Task & Purpose",
+    "title": "Appeals court allows Nidal Hasan’s execution to proceed",
+    "link": "https://taskandpurpose.com/news/federal-judge-nidal-hasan-execution-pause/",
+    "published": "2026-12-03T00:23:33Z",
+    "summary": "<p>A three-judge panel with the 10th Circuit Court of Appeals reversed a lower court’s decision, which halted the Fort Hood shooter’s death by firing squad.</p>\n<p>The post <a href=\"https://taskandpurpose.com/news/federal-judge-nidal-hasan-execution-pause/\">Appeals court allows Nidal Hasan’s execution to proceed</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
+  },
+  {
+    "source": "Publication Archive - Public Policy Institute of California",
+    "title": "College Affordability in California",
+    "link": "https://www.ppic.org/publication/college-affordability-in-california/?utm_source=rss&utm_medium=rss&utm_campaign=college-affordability-in-california",
+    "published": "2026-12-02T20:45:14Z",
+    "summary": "<p><img alt=\"photo - Young Woman Searching Books in the Library\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1333\" src=\"https://www.ppic.org/wp-content/uploads/2024/11/young-woman-searching-books-in-the-library.jpg\" width=\"2000\" /></p>For most students at California public colleges, financial aid lowers or covers tuition—and relatively few students take out loans. But nontuition costs such as food and housing constitute a large part of overall expenses. State programs and recent policy changes aim to help students meet their financial needs."
+  },
+  {
+    "source": "Task & Purpose",
+    "title": "The Army doesn’t need volume anymore. Now it’s looking for ‘precise’ recruits.",
+    "link": "https://taskandpurpose.com/news/army-recruiting-precision-over-volume/",
+    "published": "2026-12-02T20:37:14Z",
+    "summary": "<p>\"We need to know based on what the Army needs in the current environment, and then try to recruit that precise MOS,\" the head of Army Recruiting Command said.</p>\n<p>The post <a href=\"https://taskandpurpose.com/news/army-recruiting-precision-over-volume/\">The Army doesn’t need volume anymore. Now it’s looking for ‘precise’ recruits.</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
+  },
+  {
+    "source": "California Globe",
+    "title": "Left-Wing Protestors Target GardaWorld At Surprise, AZ ICE Facility As Part Of International Campaign",
+    "link": "https://californiaglobe.com/fr/left-wing-protestors-target-gardaworld-at-surprise-az-ice-facility-as-part-of-international-campaign/",
+    "published": "2026-12-02T20:34:09Z",
+    "summary": "The Surprise and San Antonio demonstrations are being promoted as part of the ‘De-ICE National Days of Action’ scheduled for December 4 and 5"
+  },
+  {
+    "source": "California Globe",
+    "title": "Does Prop. 38 Comply with the California Constitution?",
+    "link": "https://californiaglobe.com/fr/does-prop-38-comply-with-the-california-constitution/",
+    "published": "2026-12-02T20:13:52Z",
+    "summary": "Does Prop. 38 identifies a particular corporation? The answer would appear to be yes, based on there being only one corporation that appears to meet all seven specified criteria"
+  },
+  {
+    "source": "Publication Archive - Public Policy Institute of California",
+    "title": "Dual Enrollment in California",
+    "link": "https://www.ppic.org/publication/fact-sheet-dual-enrollment-in-california/?utm_source=rss&utm_medium=rss&utm_campaign=fact-sheet-dual-enrollment-in-california",
+    "published": "2026-12-02T20:12:03Z",
+    "summary": "<p><img alt=\"photo - Students Entering the Classroom in Blurred Motion\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1333\" src=\"https://www.ppic.org/wp-content/uploads/2024/11/students-entering-the-classroom-in-blurred-motion.jpg\" width=\"2000\" /></p>California continues to invest in dual enrollment programs, which give high school students access to college courses and credits. Participation has climbed in recent years along with the number of students who are achieving key college milestones. However, course-taking and outcomes vary across demographic groups and regions."
+  },
+  {
+    "source": "Capitol Weekly",
+    "title": "Does the California legislature need a special session?",
+    "link": "http://capitolweekly.net/does-the-california-legislature-need-a-special-session/",
+    "published": "2026-12-02T20:00:51Z",
+    "summary": "With talk about the current Governor or the Governor-elect calling special sessions for the regulation of artificial intelligence (AI) and wildfire liability, it raises the question whether a special session is actually required in either instance. With interest in this issue so high, intrepid Capitol lobbyist, law professor and Capitol Weekly contributor Chris Micheli weighs in. <p><strong>Continue reading the full article:</strong> <a href=\"http://capitolweekly.net/does-the-california-legislature-need-a-special-session/\">Capitol Weekly</a></p><span style=\"font-size: 0; color: transparent;\">Original article: http://capitolweekly.net/does-the-california-legislature-need-a-special-session/</span>"
+  },
+  {
+    "source": "U.S. Dept. of Veterans Affairs",
+    "title": "Veterans of every generation find their stride in adaptive sports",
+    "link": "https://www.youtube.com/watch?v=Zu-K-H_ENpQ",
+    "published": "2026-12-02T19:54:24Z",
+    "summary": "The Winter Sports Clinic bridges generations through recovery and connection.\n\nAt the National Disabled Veterans Winter Sports Clinic, there’s no single profile of a participant.\n\nVeterans arrive from different branches, eras and life experiences. Some are just beginning to navigate a new reality after injury. Others have spent decades adapting. But on the slopes, those differences fade, replaced by a shared pursuit of movement, independence and community.\n\nTwo Veterans, one 23, the other 84, show that while their personal adaptive sports experiences that brought them to the Winter Sports Clinic differ, they ultimately lead to the same place: healing.\n\nHarold Eugene Brown, 84 — Navy\n\nDrafted during the Vietnam War era, Harold Eugene Brown carries decades of experience living with reduced vision.\n\nWhile age has changed how he is able to see the world, his mindset remains steady.\n\nThrough adaptive sports and the health care he receives at the Lebanon VA Medical Center in Pennsylvania, he stays healthy and finds connection with a community he loves.\n\n“Get out there, get involved,” Brown offered as advice to fellow Veterans. “Once you’re involved, you won’t want to get away.”\n\nDuring his second year at the Winter Sports Clinic, Brown shows no signs of slowing down. Later this year, he plans to compete in the National Veterans Golden Age Games, continuing to prove that age and ability do not define limits.\n\nPhillip Wotton, 23 — Coast Guard\n\nPhillip Wotton’s journey to adaptive sports looks very different, but the determination feels familiar.\n\nA lifelong athlete who loves surfing, volleyball and the outdoors, Wotton’s life changed after a diving accident in 2024 left him paralyzed. After a year and a half of recovery, his care team at the Miami VA Medical Center introduced him to the Winter Sports Clinic.\n\nNow, he’s discovering what’s still possible.\n\n“I didn’t know how good the technology was for people to do adaptive stuff until now,” he said. “This shows I can do more recreational activities.”\n\nIn his first year at the Winter Sports Clinic, Wotton is already redefining what progress looks like. Next year, whether standing or using a sit-ski, Wotton looks forward to returning to the clinic.\n\nDespite nearly six decades between Brown and Wotton, both Veterans arrive at the same conclusion: staying engaged is everything.\n\n“Whatever sport you ever did in your life, go back and practice,” Brown said.\n\nThat message is echoed by the nearly 320 Veteran participants at the 40th National Disabled Veterans Winter Sports Clinic where recovery is not a finish line, it’s an ongoing process.\n\nPrograms like the Winter Sports Clinic reflect VA’s broader efforts to expand access to adaptive sports and recreation.\n\nVA recently committed $16 million to adaptive sports programming, expanding access and connecting more Veterans with opportunities like the Winter Sports Clinic. Investments like these ensure every Veteran, regardless of age or ability, can rediscover what they’re capable of.\n\nThe National Disabled Veterans Winter Sports Clinic is the world leader in rehabilitation for profoundly disabled Veterans from across the country. Veterans with TBI, spinal cord injuries, visual impairments, amputations, multiple sclerosis and other severe disabilities are challenged to overcome perceived limitations through adaptive skiing, sled hockey, scuba diving, rock wall climbing, education and other activities. It is the largest rehabilitative event of its kind in the world.\n\nVeterans interested in participating in the National Disabled Veterans Winter Sports Clinic can review qualifications and applications here: https://wintersportsclinic.org/"
+  },
+  {
+    "source": "Capitol Weekly",
+    "title": "Could prediction market manipulation change an election?",
+    "link": "http://capitolweekly.net/could-prediction-market-manipulation-actually-change-the-outcome-of-an-election/",
+    "published": "2026-12-02T18:01:49Z",
+    "summary": "There is growing concern among pollsters about the potential impact of prediction markets on our election systems. But California pollsters are hardly the only people worrying about the effect of prediction market manipulation on election outcomes.<p><strong>Continue reading the full article:</strong> <a href=\"http://capitolweekly.net/could-prediction-market-manipulation-actually-change-the-outcome-of-an-election/\">Capitol Weekly</a></p><span style=\"font-size: 0; color: transparent;\">Original article: http://capitolweekly.net/could-prediction-market-manipulation-actually-change-the-outcome-of-an-election/</span>"
+  },
+  {
+    "source": "Task & Purpose",
+    "title": "A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses",
+    "link": "https://taskandpurpose.com/news/veteran-meta-ai-glasses-congress/",
+    "published": "2026-12-02T17:31:51Z",
+    "summary": "<p>Donald Overton Jr. has been working with Meta to develop their AI glasses and make them free for 130,000 blind veterans.</p>\n<p>The post <a href=\"https://taskandpurpose.com/news/veteran-meta-ai-glasses-congress/\">A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
+  },
+  {
+    "source": "California Globe",
+    "title": "One Party, One Trillion: California’s Debt Has a Return Address",
+    "link": "https://californiaglobe.com/fl/one-party-one-trillion-californias-debt-has-a-return-address/",
+    "published": "2026-12-02T16:28:27Z",
+    "summary": "California’s cities, counties and school districts owe $1.06 trillion – more than any other state"
+  },
+  {
+    "source": "Capitol Weekly",
+    "title": "Big business comes for California housing",
+    "link": "http://capitolweekly.net/big-business-comes-for-california-housing/",
+    "published": "2026-12-02T16:00:44Z",
+    "summary": "<p>Capitol Weekly welcomes Opinions on California public policy or politics. Please read our <a href=\"https://capitolweekly.net/about-us/submission-guidelines-for-op-eds/\">guidelines for opinion pieces</a> before submitting an Op-Ed. Submissions that do not adhere to our guidelines will not be considered for publication. </p> <p>OPINION — In November,<p><strong>Continue reading the full article:</strong> <a href=\"http://capitolweekly.net/big-business-comes-for-california-housing/\">Capitol Weekly</a></p><span style=\"font-size: 0; color: transparent;\">Original article: http://capitolweekly.net/big-business-comes-for-california-housing/</span>"
+  },
+  {
+    "source": "California Globe",
+    "title": "Special Statute Designations: A Unique Drafting Rule in California",
+    "link": "https://californiaglobe.com/articles/special-statute-designations-a-unique-drafting-rule-in-california/",
+    "published": "2026-12-02T15:40:51Z",
+    "summary": "How do legislative drafters justify special statutes?"
+  },
+  {
+    "source": "Task & Purpose",
+    "title": "West Point is calling in reinforcements to make its famous gray pants",
+    "link": "https://taskandpurpose.com/news/west-point-grey-pants-shortages/",
+    "published": "2026-12-02T14:34:04Z",
+    "summary": "<p>West Point is in need of approximately 9,300 pairs of pants, so they're getting some help from a factory that traditionally makes equipment to protect against chemical, biological, radiological and nuclear threats.</p>\n<p>The post <a href=\"https://taskandpurpose.com/news/west-point-grey-pants-shortages/\">West Point is calling in reinforcements to make its famous gray pants</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
+  },
+  {
+    "source": "The Official United States Marine Corps Public Website News",
+    "title": "Mr. Dakota Meyer and the Barracks Task Force Visit MCAS Cherry Point",
+    "link": "https://www.marines.mil/News/Article/Article/4662673/mr-dakota-meyer-and-the-barracks-task-force-visit-mcas-cherry-point/",
+    "published": "2026-12-02T13:39:00Z",
+    "summary": "Mr. Dakota Meyer, senior adviser to the Secretary of War, Barracks Task Force, visited Marine Corps Air Station Cherry Point Nov. 30 to assess unaccompanied housing conditions, engage with service members and installation leadership, and discuss ongoing efforts to improve military barracks across the Department of War.<br /> \n<img alt=\"During the visit, Meyer and BTF representatives met with installation leadership and key personnel, toured four unaccompanied housing barracks and held one-on-one engagements with service members. These engagements provided an opportunity for installation personnel to identify immediate concerns, communicate long-term infrastructure requirements and discuss unaccompanied housing challenges unique to MCAS Cherry Point and the surrounding Eastern North Carolina region. (U.S. Marine Corps photo by Lance Cpl. Dillon Anderson)\" src=\"https://media.defense.gov/2026/Dec/02/2004039626/115/75/0/261130-M-QO063-2269.JPG\" /> <br />"
   },
   {
     "source": "Governor of California",
@@ -56,11 +196,11 @@
     "summary": "<img alt=\"Blue graphic with a white California bear and star logo on the left and the words “Governor Gavin Newsom” in bold white capital letters on the right.\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://www.gov.ca.gov/wp-content/uploads/2024/05/6C94C750-0DF8-46C6-A8E3-00EA4F1B1ADD-150x150.jpeg\" width=\"150\" />\n<p><a href=\"https://www.gov.ca.gov/2026/12/01/governor-newsom-announces-appointments-12-1-2026/\" rel=\"nofollow\">Source</a></p>"
   },
   {
-    "source": "California Globe",
-    "title": "MacKenzie Scott, Billionaire Donor to Planned Parenthood and Socialist-Aligned Groups, Gives $20 Million to Phoenix’s Heard Museum",
-    "link": "https://californiaglobe.com/fr/mackenzie-scott-billionaire-donor-to-planned-parenthood-and-socialist-aligned-groups-gives-20-million-to-phoenixs-heard-museum/",
-    "published": "2026-12-01T23:38:01Z",
-    "summary": "Scott, the former wife of Amazon founder Jeff Bezos, has emerged as one of the nation’s largest private philanthropic donors since committing in 2019 to distribute the majority of her fortune"
+    "source": "Governor of California",
+    "title": "Governor, First Partner statement on the passing of Warren Buffett",
+    "link": "https://www.gov.ca.gov/2026/12/01/governor-first-partner-statement-on-the-passing-of-warren-buffett/",
+    "published": "2026-12-02T00:37:46Z",
+    "summary": "<img alt=\"Blue graphic featuring the official Seal of the Governor of the State of California in white and blue.\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://www.gov.ca.gov/wp-content/uploads/2019/02/GovernorSeal-Blue.png?resize=150,150\" width=\"150\" />\n<p><a href=\"https://www.gov.ca.gov/2026/12/01/governor-first-partner-statement-on-the-passing-of-warren-buffett/\" rel=\"nofollow\">Source</a></p>"
   },
   {
     "source": "Governor of California",
@@ -84,27 +224,6 @@
     "summary": "<img alt=\"Blue graphic featuring the official Seal of the Governor of the State of California in white and blue.\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://www.gov.ca.gov/wp-content/uploads/2019/02/GovernorSeal-Blue.png?resize=150,150\" width=\"150\" />\n<p><a href=\"https://www.gov.ca.gov/2026/12/01/governor-newsom-proclaims-world-aids-day-2/\" rel=\"nofollow\">Source</a></p>"
   },
   {
-    "source": "Governor of California",
-    "title": "Governor Newsom dedicates new 240-bed skilled nursing and memory care facility at Yountville Veterans Home",
-    "link": "https://www.gov.ca.gov/2026/12/01/governor-newsom-dedicates-new-240-bed-skilled-nursing-and-memory-care-facility-at-yountville-veterans-home/",
-    "published": "2026-12-01T22:17:24Z",
-    "summary": "<img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://www.gov.ca.gov/wp-content/uploads/2026/12/IMG_9337-150x150.png\" width=\"150\" />\n<p><a href=\"https://www.gov.ca.gov/2026/12/01/governor-newsom-dedicates-new-240-bed-skilled-nursing-and-memory-care-facility-at-yountville-veterans-home/\" rel=\"nofollow\">Source</a></p>"
-  },
-  {
-    "source": "California Globe",
-    "title": "The ’30-Day in Print’ Rule: A Constitutional Safeguard in California’s Legislative Process",
-    "link": "https://californiaglobe.com/articles/the-30-day-in-print-rule-a-constitutional-safeguard-in-californias-legislative-process/",
-    "published": "2026-12-01T22:11:15Z",
-    "summary": "Subsequent amendments or ‘gut-and-amend’ swaps do not restart the 30-day window"
-  },
-  {
-    "source": "California Globe",
-    "title": "Termed-Out Gov. Newsom Arranging High Paying State Jobs for Aids and Loyalists",
-    "link": "https://californiaglobe.com/fr/termed-out-gov-newsom-arranging-high-paying-state-jobs-for-aids-and-loyalists/",
-    "published": "2026-12-01T22:06:49Z",
-    "summary": "Gavin Newsom treats his friends well &#8211; as long as the big salaries and perks aren&#8217;t coming out of his own pocket"
-  },
-  {
     "source": "Publication Archive - Public Policy Institute of California",
     "title": "Who Are Victims of Crime in California?",
     "link": "https://www.ppic.org/publication/who-are-victims-of-crime-in-california/?utm_source=rss&utm_medium=rss&utm_campaign=who-are-victims-of-crime-in-california",
@@ -112,39 +231,11 @@
     "summary": "<p><img alt=\"photo - Yellow Crime Tape at Night\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1333\" src=\"https://www.ppic.org/wp-content/uploads/2026/11/yellow-crime-tape-at-night.jpg\" width=\"2000\" /></p>To better understand the scope of criminal victimization in California and improve support for crime victims, policymakers need to know more about who is victimized, the factors that contribute to crimes being solved, and the extent to which victim services are accessed."
   },
   {
-    "source": "CalMatters",
-    "title": "El líder del SEIU, impulsor del impuesto a los multimillonarios de California, se encuentra en el ojo del huracán por acusaciones de agresión",
-    "link": "https://calmatters.org/calmatters-en-espanol/2026/12/lider-del-seiu-california-acusaciones/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-    "published": "2026-12-01T20:01:18Z",
-    "summary": "<figure><img alt=\"A person with white hair and wearing a tan blazer, blue shirt and dark pants, gestures with their right hand as they speak while sitting on a chair on a stage. A blue graphic with the Politico logo can be seen in the background.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/081126_Dave-Regan_AP_CM_01.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>Las investigaciones internas habrían rvelado que Dave Regan, el visionario del sindicato SEIU-United Healthcare Workers West detrás del fallido impuesto a los multimillonarios, acosó e intimidó a empleadas durante años. La audiencia disciplinaria comienza el 1 de diciembre."
-  },
-  {
     "source": "Publication Archive - Public Policy Institute of California",
     "title": "Policy Brief: Who Are Victims of Crime in California?",
     "link": "https://www.ppic.org/publication/policy-brief-who-are-victims-of-crime-in-california/?utm_source=rss&utm_medium=rss&utm_campaign=policy-brief-who-are-victims-of-crime-in-california",
     "published": "2026-12-01T20:01:16Z",
     "summary": "<p><img alt=\"photo - Yellow Crime Tape at Night\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1333\" src=\"https://www.ppic.org/wp-content/uploads/2026/11/yellow-crime-tape-at-night.jpg\" width=\"2000\" /></p>To help policymakers understand and address crime victimization across the state, we analyzed recent data drawn from more than a million incident reports. We examined differences in violent and property crime victimization across demographic groups and crime types, variation in crime-solving rates, and state efforts to support victims."
-  },
-  {
-    "source": "CalMatters",
-    "title": "“Tenía miedo”: Por qué las pruebas de detección de problemas de salud mental no están funcionando para muchas madres de California",
-    "link": "https://calmatters.org/calmatters-en-espanol/2026/12/deteccion-de-problemas-de-salud-mental-maternal/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-    "published": "2026-12-01T19:56:38Z",
-    "summary": "<figure><img alt=\"A person’s face is seen in close-up alongside two reflections in a mirror decorated with handwritten affirmations, including “Beautiful” and “Determined.” Sunlight illuminates portions of their face against the dark surroundings.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/091926_Maternal_Mental_Health_JL_CM_03.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>This article is also available in English. Read it here. Formar una familia no resultó como Latrice Wilburn lo había imaginado. Seis meses después de dar a luz, la joven de 25 años lloraba desconsoladamente en el suelo de la habitación que alquilaba en Davis, mientras su hija lloraba a gritos en el colchón individual [&#8230;]"
-  },
-  {
-    "source": "CalMatters",
-    "title": "Por qué una fuerte tormenta podría provocar una inundación catastrófica en las comunidades afectadas por los incendios de Los Ángeles",
-    "link": "https://calmatters.org/calmatters-en-espanol/2026/12/tormenta-inundacion-catastrofica-los-angeles/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-    "published": "2026-12-01T19:00:50Z",
-    "summary": "<figure><img alt=\"Cars pass mud and debris along a road marked by green cones after a rainy day.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/020524_LA-Flooding_TS_CM_05.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>Los Ángeles ordenó la evacuación de unas 215 propiedades cercanas a zonas afectadas por incendios ante la proximidad de la tormenta."
-  },
-  {
-    "source": "Capitol Weekly",
-    "title": "Gov. Newsom, don’t leave $6 billion in education funding on the table",
-    "link": "http://capitolweekly.net/gov-newsom-dont-leave-6-billion-in-education-funding-on-the-table/",
-    "published": "2026-12-01T16:00:01Z",
-    "summary": "California taxpayers could generate $6.2 billion in scholarship contributions to programs offering educational resources.<p><strong>Continue reading the full article:</strong> <a href=\"http://capitolweekly.net/gov-newsom-dont-leave-6-billion-in-education-funding-on-the-table/\">Capitol Weekly</a></p><span style=\"font-size: 0; color: transparent;\">Original article: http://capitolweekly.net/gov-newsom-dont-leave-6-billion-in-education-funding-on-the-table/</span>"
   },
   {
     "source": "Capitol Weekly",
@@ -155,52 +246,10 @@
   },
   {
     "source": "Task & Purpose",
-    "title": "Nidal Hasan’s execution paused by federal judge days before it is carried out",
-    "link": "https://taskandpurpose.com/news/federal-judge-nidal-hasan-execution-pause/",
-    "published": "2026-12-01T15:03:49Z",
-    "summary": "<p>A federal judge halted Hasan’s execution, set for Thursday, to allow the Fort Hood shooter to file a legal challenge.</p>\n<p>The post <a href=\"https://taskandpurpose.com/news/federal-judge-nidal-hasan-execution-pause/\">Nidal Hasan’s execution paused by federal judge days before it is carried out</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
-  },
-  {
-    "source": "Task & Purpose",
     "title": "Navy facing ‘stark’ retention problem, eyes bonuses for mid-career officers",
     "link": "https://taskandpurpose.com/news/navy-aviation-retention-incentives/",
     "published": "2026-12-01T14:34:13Z",
     "summary": "<p>The Navy is seeing most of its retention challenges among mid-career Navy pilots and officers. </p>\n<p>The post <a href=\"https://taskandpurpose.com/news/navy-aviation-retention-incentives/\">Navy facing ‘stark’ retention problem, eyes bonuses for mid-career officers</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
-  },
-  {
-    "source": "Governor of California",
-    "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation",
-    "link": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/",
-    "published": "2026-12-01T14:01:38Z",
-    "summary": "<img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://www.gov.ca.gov/wp-content/uploads/2026/11/California-sues-Berkshire-Hathaway-subsidiaries-alleging-widespread-gas-price-manipulation-SEO-GFX-v3-150x150.png\" width=\"150\" />\n<p><a href=\"https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/\" rel=\"nofollow\">Source</a></p>"
-  },
-  {
-    "source": "CalMatters",
-    "title": "Evacuations already underway as powerful storm hits LA",
-    "link": "https://calmatters.org/newsletter/los-angeles-storm-el-nino/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-    "published": "2026-12-01T14:00:00Z",
-    "summary": "<figure><img alt=\"A person wearing a maroon shirt and brown pants, uses a shovel to fill up brown bags with sand that can be seen in the foreground of the frame.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/11/113026_SoCal-Storm_GETTY_CM_01.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>Six inches of rain in Los Angeles is the kind of forecast that makes your head spin. Be careful out there, friends.&#160; Today is Giving Tuesday and we would love to have your support if it fits your budget. We have two matches tripling donations today. We appreciate your help in bringing Californians together with [&#8230;]"
-  },
-  {
-    "source": "California Political Review",
-    "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
-    "link": "https://capoliticalreview.com/2026/12/01/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/",
-    "published": "2026-12-01T13:30:14Z",
-    "summary": "<p>LOS ANGELES (AP) — The ascension of progressive Jane Kim into one of California’s most powerful yet overlooked statewide offices could lead to a massive transformation of how the state insures homes against increasingly catastrophic wildfires. Kim, a former San Francisco County supervisor backed by Vermont Sen. Bernie Sanders, was elected as insurance commissioner in [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/12/01/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/\">Read More and Comment: New California insurance commissioner has a bold plan for state-run wildfire insurance</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/12/01/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/\">New California insurance commissioner has a bold plan for state-run wildfire insurance</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
-  },
-  {
-    "source": "California Political Review",
-    "title": "California’s homeless crisis is now Becerra’s problem. His approach may differ from Newsom’s",
-    "link": "https://capoliticalreview.com/2026/12/01/californias-homeless-crisis-is-now-becerras-problem-his-approach-may-differ-from-newsoms/",
-    "published": "2026-12-01T13:00:59Z",
-    "summary": "<p>Welcome to CalMatters, the only nonprofit newsroom devoted solely to covering issues that affect all Californians. Sign up for WhatMatters to receive the latest news and commentary on the most important issues in the Golden State. With the new year comes a new governor. Will it also bring a new strategy to fight California’s homelessness crisis? As [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/12/01/californias-homeless-crisis-is-now-becerras-problem-his-approach-may-differ-from-newsoms/\">Read More and Comment: California’s homeless crisis is now Becerra’s problem. His approach may differ from Newsom’s</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/12/01/californias-homeless-crisis-is-now-becerras-problem-his-approach-may-differ-from-newsoms/\">California’s homeless crisis is now Becerra’s problem. His approach may differ from Newsom’s</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
-  },
-  {
-    "source": "Task & Purpose",
-    "title": "2 Marines stopped man from opening plane door mid-flight",
-    "link": "https://taskandpurpose.com/news/marines-stop-man-american-airlines-door/",
-    "published": "2026-11-30T22:27:37Z",
-    "summary": "<p>Video posted online showed passengers and crew tussling with the man outside the cockpit. The FAA and FBI are investigating.</p>\n<p>The post <a href=\"https://taskandpurpose.com/news/marines-stop-man-american-airlines-door/\">2 Marines stopped man from opening plane door mid-flight</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
   },
   {
     "source": "The Liberal OC",
@@ -217,27 +266,6 @@
     "summary": "I hope everyone had a wonderful Thanksgiving.  I certainly did as the kds were home and we helped a dear friend pack up for a <a class=\"mh-excerpt-more\" href=\"https://theliberaloc.com/2026/11/30/vern-nelsons-hypocrisy/\" title=\"Vern Nelson&#8217;s Hypocrisy\">[...]</a>"
   },
   {
-    "source": "Task & Purpose",
-    "title": "Trump-class battleship could cost almost as much as an aircraft carrier",
-    "link": "https://taskandpurpose.com/news/trump-class-battleships-cost-report-navy/",
-    "published": "2026-11-30T20:13:53Z",
-    "summary": "<p>A fleet of 15 nuclear-powered guided-missile battleships could be among the largest and most expensive ships in the Navy’s history.</p>\n<p>The post <a href=\"https://taskandpurpose.com/news/trump-class-battleships-cost-report-navy/\">Trump-class battleship could cost almost as much as an aircraft carrier</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
-  },
-  {
-    "source": "Task & Purpose",
-    "title": "New Dutch memorial honors Black American soldiers from World War II",
-    "link": "https://taskandpurpose.com/history/black-soldiers-netherlands-memorial-margraten/",
-    "published": "2026-11-30T19:55:09Z",
-    "summary": "<p>The memorial at Eijsden-Margraten was unveiled a year after panels on the Black Liberators were taken down at the Netherlands American Cemetery.</p>\n<p>The post <a href=\"https://taskandpurpose.com/history/black-soldiers-netherlands-memorial-margraten/\">New Dutch memorial honors Black American soldiers from World War II</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
-  },
-  {
-    "source": "Capitol Weekly",
-    "title": "The Micheli Minute for November 30, 2026",
-    "link": "http://capitolweekly.net/the-micheli-minute-for-november-30-2026/",
-    "published": "2026-11-30T16:28:01Z",
-    "summary": "Lobbyist, author and McGeorge law professor Chris Micheli offers a quick look at what’s coming up this week under the Capitol Dome.<p><strong>Continue reading the full article:</strong> <a href=\"http://capitolweekly.net/the-micheli-minute-for-november-30-2026/\">Capitol Weekly</a></p><span style=\"font-size: 0; color: transparent;\">Original article: http://capitolweekly.net/the-micheli-minute-for-november-30-2026/</span>"
-  },
-  {
     "source": "Capitol Weekly",
     "title": "John Cox wants to Hear the People",
     "link": "http://capitolweekly.net/john-cox-wants-to-hear-the-people/",
@@ -250,27 +278,6 @@
     "link": "https://www.marines.mil/News/Article/Article/4661147/a-new-generation-of-service-cousins-join-the-ranks-of-the-us-marine-corps/",
     "published": "2026-11-30T13:21:00Z",
     "summary": "Moving across 11 duty stations over 18 years, Private First Class Nicholas Thurber spent his entire life surrounded by the Marine Corps. Now, alongside his cousin, Private First Class Leighla Thurber, he is officially carrying forward a family legacy of service.<br /> \n<img alt=\"U.S. Marine Corps Pfc. Leighla Thurber, left, CWO3 Justin Thurber, center, and Pfc. Nicholas Thurber pose for a photo in front of the 9th Marine Corps District headquarters at Naval Station Great Lakes, Illinois, Nov. 23, 2026. CWO3 Thurber posed with his son and niece for a feature story highlighting their family\" src=\"https://media.defense.gov/2026/Nov/30/2004038774/115/75/0/261123-M-PT971-5142.JPG\" /> <br />"
-  },
-  {
-    "source": "California Political Review",
-    "title": "Ringside: What Really Keeps California’s Electricity So Expensive?",
-    "link": "https://capoliticalreview.com/2026/11/30/ringside-what-really-keeps-californias-electricity-so-expensive/",
-    "published": "2026-11-30T13:00:08Z",
-    "summary": "<p>California will never rely on intermittent sources for 100 percent of its electricity Californians reportedly consumed over 267,000 gigawatt-hours (GWh) of electricity in 2025, with just under 206,000 GWh produced in-state and nearly 62,000 GWh imported from other states. California’s determination to further electrify its economy is reflected in the official state goal to consume [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/11/30/ringside-what-really-keeps-californias-electricity-so-expensive/\">Read More and Comment: Ringside: What Really Keeps California’s Electricity So Expensive?</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/11/30/ringside-what-really-keeps-californias-electricity-so-expensive/\">Ringside: What Really Keeps California’s Electricity So Expensive?</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
-  },
-  {
-    "source": "California Political Review",
-    "title": "California’s Rainy-Day Fund Doubles; The Checking Account Goes Negative",
-    "link": "https://capoliticalreview.com/2026/11/29/californias-rainy-day-fund-doubles-the-checking-account-goes-negative/",
-    "published": "2026-11-29T13:30:38Z",
-    "summary": "<p>Voters should now ask what Sacramento is spending, and on whom, while the people who fund all of it wait their turn On Friday, the Nasdaq composite fell 5.3% in a single session and finished 2.7% below where it began 2026. Two days earlier, the Legislative Analyst’s Office (LAO) had called California’s budget “structurally overextended [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/11/29/californias-rainy-day-fund-doubles-the-checking-account-goes-negative/\">Read More and Comment: California’s Rainy-Day Fund Doubles; The Checking Account Goes Negative</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/11/29/californias-rainy-day-fund-doubles-the-checking-account-goes-negative/\">California’s Rainy-Day Fund Doubles; The Checking Account Goes Negative</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
-  },
-  {
-    "source": "California Political Review",
-    "title": "Name change for John Wayne Airport to be discussed Tuesday by OC Board of Supervisors",
-    "link": "https://capoliticalreview.com/2026/11/29/name-change-for-john-wayne-airport-to-be-discussed-tuesday-by-oc-board-of-supervisors/",
-    "published": "2026-11-29T13:00:52Z",
-    "summary": "<p>John Wayne Airport could see the famed actor’s name dropped, and the airport returned to its original Orange County Airport name under a new proposal before the OC Board of Supervisors. The county supervisors are scheduled to consider the name change Tuesday, Dec. 1, just weeks after the nomination of John Wayne for the 2026 [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/11/29/name-change-for-john-wayne-airport-to-be-discussed-tuesday-by-oc-board-of-supervisors/\">Read More and Comment: Name change for John Wayne Airport to be discussed Tuesday by OC Board of Supervisors</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/11/29/name-change-for-john-wayne-airport-to-be-discussed-tuesday-by-oc-board-of-supervisors/\">Name change for John Wayne Airport to be discussed Tuesday by OC Board of Supervisors</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
   },
   {
     "source": "The Liberal OC",
@@ -294,11 +301,11 @@
     "summary": "&#160; Steve Hilton, the British-born former Fox News host and failed 2026 Republican gubernatorial candidate, has endorsed State Sen. Tony Strickland for California Republican Party <a class=\"mh-excerpt-more\" href=\"https://theliberaloc.com/2026/11/24/steve-hiltons-endorsement-of-tony-strickland-for-state-party-chair-only-underscores-the-california-gops-dysfunction/\" title=\"Steve Hilton’s endorsement of Tony Strickland for State Party Chair only underscores the California GOP’s dysfunction.\">[...]</a>"
   },
   {
-    "source": "Capitol Weekly",
-    "title": "Experts Expound: Thanksgiving edition",
-    "link": "http://capitolweekly.net/experts-expound-thanksgiving-edition/",
-    "published": "2026-11-24T16:00:13Z",
-    "summary": "Last month we asked our experts what scared them from the last legislative session. This month we turn to a happier topic.<p><strong>Continue reading the full article:</strong> <a href=\"http://capitolweekly.net/experts-expound-thanksgiving-edition/\">Capitol Weekly</a></p><span style=\"font-size: 0; color: transparent;\">Original article: http://capitolweekly.net/experts-expound-thanksgiving-edition/</span>"
+    "source": "The Auditor",
+    "title": "Exemplar Global Updates Regarding ISO 9001:2026 and ISO 14001:2026",
+    "link": "https://theauditoronline.com/exemplar-global-updates-regarding-iso-90012026-and-iso-140012026/",
+    "published": "2026-11-24T01:18:31Z",
+    "summary": "<p>2026 has been an important year for conformity assessment professionals throughout industry. In April, ISO 14001:2026 was released, followed by ISO 9001:2026 in September. These two most important management system standards demand a fresh look by those who implement systems and audit against ISO 9001 and ISO 14001, not to mention the training providers and [&#8230;]</p>\n<p><a href=\"https://theauditoronline.com/exemplar-global-updates-regarding-iso-90012026-and-iso-140012026/\">Exemplar Global Updates Regarding ISO 9001:2026 and ISO 14001:2026</a> on <a href=\"https://theauditoronline.com\">The Auditor</a>.</p>"
   },
   {
     "source": "The Liberal OC",
@@ -341,13 +348,6 @@
     "link": "https://www.youtube.com/shorts/uxx6bkZd3do",
     "published": "2026-11-19T20:00:55Z",
     "summary": "Veterans can call the VA health line for virtual access to pharmacy support, appointment scheduling, nurse support, and virtual urgent care."
-  },
-  {
-    "source": "U.S. Dept. of Veterans Affairs",
-    "title": "Orlando VAHCS Pharmacy PGY-1 and PGY-2 Residencies",
-    "link": "https://www.youtube.com/watch?v=WS_-8d6GbXU",
-    "published": "2026-11-19T18:48:09Z",
-    "summary": "Welcome to Orlando!\n\nCome take a look at our pharmacy PGY-1 and PGY-2 residency programs. This recruitment video highlights the benefits of a pharmacy residency at Orlando VAHCS. Explore the many aspects of Orlando, beyond theme parks, that draw new residents daily. Learn about the Pharmacy Service at Orlando VA HCS and understand why many choose Orlando VA for their careers. Our diverse learning experiences produce residents that are competitive at attaining PGY-2 residencies or obtaining employment in their field of choice.\n\nThank you for your interest in our residency programs.\n\nTo learn more about our residency program, please visit:\nhttps://www.va.gov/orlando-health-care/work-with-us/internships-and-fellowships/\n\n#OrlandoVA #Pharmacy #Residency\n\nChapters\n00:00 Introduction to Orlando VA HCS\n00:47 Orlando: The City Beautiful\n01:10 The Pharmacy Service\n02:03 PGY-1 Residency Program\n03:25 PGY-2 Cardiology Residency Program\n05:14 Ending, Program Codes, and QR Code"
   },
   {
     "source": "The Official United States Marine Corps Public Website News",
@@ -397,20 +397,6 @@
     "link": "https://www.marines.mil/News/Article/Article/4649049/cpl-nathan-armstrong-a-marine-willing-to-charge-into-fire/",
     "published": "2026-11-16T18:31:31Z",
     "summary": "A normal evening with friends quickly turned into an adrenaline filled night for U.S. Marine Corps Cpl. Nathan Armstrong, who found himself inside a burning vehicle, pulling a man to safety on Aug. 3, 2026. The 21-year-old was recognized, along with two other active-duty Marines, by Beaufort County Sheriff’s Office Nov. 9, 2026, for their heroic actions, near Marine Corps Air Station Beaufort, South Carolina.<br /> \n<img alt=\"U.S. Marine Corps Sgt. Isaac T. Ames, left, vehicle recovery operator, Cpl. Caleb L. Crawford, right, ammunition chief, both with Marine Wing Support Squadron (MWSS) 273, Marine Air Control Group 28, 2nd Marine Aircraft Wing, and Cpl. Nathan C. Armstrong, center, automotive maintenance technician with Combat Logistics Company 23, 2nd Combat Readiness Regiment, 2nd Marine Logistics Group, pose for a photo with their awards after a Beaufort County Sheriff’s Office Awards ceremony in Beaufort, South Carolina, Nov. 9, 2026. Ames, Crawford and Armstrong were all awarded Life Saving Awards for outstanding bravery while saving a driver from a burning vehicle on Aug. 3, 2026. Ames is a native of Colorado. Crawford is a native of Georgia. Armstrong is a native of Pennsylvania. (U.S. Marine Corps photo by Lance Cpl. Carl J. Walters)\" src=\"https://media.defense.gov/2026/Nov/16/2004027454/115/75/0/261109-M-RD420-1008.JPG\" /> <br />"
-  },
-  {
-    "source": "U.S. Dept. of Veterans Affairs",
-    "title": "From Psychology trainee to trusted provider",
-    "link": "https://www.youtube.com/watch?v=-nWZH99hNHs",
-    "published": "2026-11-16T14:16:53Z",
-    "summary": "Discover how VA’s noncompetitive hiring pathway helps retain skilled health professions trainees, strengthen VA's workforce, and ensure continuity of care for Veterans through trusted patient-provider relationships."
-  },
-  {
-    "source": "The Official United States Marine Corps Public Website News",
-    "title": "Marine Corps advances plans for reserve integration at Blount Island",
-    "link": "https://www.marines.mil/News/Article/Article/4650278/marine-corps-advances-plans-for-reserve-integration-at-blount-island/",
-    "published": "2026-11-14T00:14:00Z",
-    "summary": "Marine Corps leaders are advancing plans to give reservists hands-on logistics opportunities and dedicated space at Marine Corps Support Facility Blount Island, Florida.<br /> \n<img alt=\"Marine Corps advances plans for reserve integration at Blount Island\" src=\"https://media.defense.gov/2026/Nov/13/2004028079/115/75/0/261113-M-BD377-9288.JPG\" /> <br />"
   },
   {
     "source": "CVA News & Media",
@@ -483,6 +469,13 @@
     "summary": "<p><img alt=\"photo - Woman Voting in a Polling Booth at a Polling Station\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1333\" src=\"https://www.ppic.org/wp-content/uploads/2026/11/woman-voting-in-a-polling-booth-at-a-polling-station.jpg\" width=\"2000\" /></p>Most Californians trust that votes will be accurately counted—even as they express doubts about government and democracy."
   },
   {
+    "source": "The Auditor",
+    "title": "Celebrating Young Quality Leaders with ASQ’s 40 Under 40",
+    "link": "https://theauditoronline.com/celebrating-young-quality-leaders-with-asqs-40-under-40/",
+    "published": "2026-11-02T15:34:13Z",
+    "summary": "<p>In conjunction with World Quality Month, ASQ’s Quality Progress magazine recently released its list of 40 rising young leaders and trailblazers under the age of 40. The feature, “Bearing the Torch,” appears in the November 2026 issue.* As a proud member of the ASQ family, Exemplar Global is also shining a spotlight on this notable [&#8230;]</p>\n<p><a href=\"https://theauditoronline.com/celebrating-young-quality-leaders-with-asqs-40-under-40/\">Celebrating Young Quality Leaders with ASQ’s 40 Under 40</a> on <a href=\"https://theauditoronline.com\">The Auditor</a>.</p>"
+  },
+  {
     "source": "Your Leo Nation",
     "title": "Two Dan Sullivans, One Alaska Ballot | Chief Mark Garrett",
     "link": "https://yourleonation.org",
@@ -497,13 +490,6 @@
     "summary": "<p>“California Democrats mourn the loss of a giant today. Dolores Huerta was a force of nature who dedicated her life to empowering and uplifting others. Even in the darkest of times, her voice and her life will forever be an example of what it means to never give up and never give in. We honor [&#8230;]</p>\n<p>The post <a href=\"https://cadem.org/statement-from-cadem-chair-rusty-hicks-on-the-passing-of-labor-icon-dolores-huerta/\">Statement from CADEM Chair Rusty Hicks on the Passing of Labor Icon Dolores Huerta</a> appeared first on <a href=\"https://cadem.org\">California Democratic Party</a>.</p>"
   },
   {
-    "source": "Publication Archive - Public Policy Institute of California",
-    "title": "PPIC Statewide Survey: Californians and Their Government",
-    "link": "https://www.ppic.org/publication/ppic-statewide-survey-californians-and-their-government-october-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ppic-statewide-survey-californians-and-their-government-october-2026",
-    "published": "2026-10-28T04:00:48Z",
-    "summary": "<p><img alt=\"photo - California State Capitol Dome with US and California Flags against Sky\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1333\" src=\"https://www.ppic.org/wp-content/uploads/2026/09/california-state-capitol-dome-with-US-and-california-flags-against-sky.jpg\" width=\"2000\" /></p>Key findings of the survey include: As Election Day approaches, Californians are very pessimistic about the direction of the country, the state, and the economy. In the governor’s race, Democrat Xavier Becerra continues to lead Republican Steve Hilton by a large margin. Among likely voters, Democrats are far more excited than Republicans or independents about voting in congressional races."
-  },
-  {
     "source": "Your Leo Nation",
     "title": "LA Sheriff Race: Alex Villanueva with Mark Garrett",
     "link": "https://www.yourleonation.org",
@@ -511,11 +497,11 @@
     "summary": "<p>Mark Garrett sits down with former Los Angeles County Sheriff Alex Villanueva for a conversation about the sheriff’s race, department morale, recruiting and retention, emergency response, and preparations for the 2028 Olympics.</p><p><br /></p><p>They also discuss accountability, deputy-gang allegations, and the difference between arrests and reported crime.</p><p><br /></p><p>Guest: Alex Villanueva</p><p>Host: Mark Garrett</p><p>Recorded October 21, 2026</p><p><br /></p><p>Subscribe to Your LEO Nation for conversations about law enforcement, leadership and public safety.</p><p><a href=\"https://www.yourleonation.org\" rel=\"noopener noreferrer nofollow\">https://www.yourleonation.org</a></p>"
   },
   {
-    "source": "Publication Archive - Public Policy Institute of California",
-    "title": "Priorities for California’s Water",
-    "link": "https://www.ppic.org/publication/priorities-for-californias-water/?utm_source=rss&utm_medium=rss&utm_campaign=priorities-for-californias-water",
-    "published": "2026-10-21T19:31:36Z",
-    "summary": "<p><img alt=\"photo - Seal of the State of California\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1333\" src=\"https://www.ppic.org/wp-content/uploads/2025/02/seal-of-the-state-of-california.jpg\" width=\"2000\" /></p>Even for a seasoned water expert, stewarding California’s complex water system is no easy task. The good news is that the state’s next governor will inherit an experienced workforce that has persevered in addressing the state’s thorniest water issues. In this report, we offer concrete ideas for how to steer—and even transform—California water."
+    "source": "The Auditor",
+    "title": "ASQ Excellence Roundtable: Learn to Audit ISO 9001:2026 with ISO 19011:2026",
+    "link": "https://theauditoronline.com/asq-excellence-roundtable-learn-to-audit-iso-90012026-with-iso-190112026/",
+    "published": "2026-10-21T19:24:21Z",
+    "summary": "<p>The 2026 Excellence Roundtable is coming soon!  This event offers exclusive access to ASQ’s latest Insights on Excellence research through expert-led discussions. The Excellence Roundtable features thought leaders from a variety of industries who share real-world applications, data-driven strategies, and emerging trends in quality and performance excellence. The upcoming Excellence Roundtable is titled, “ISO Double Jeopardy: [&#8230;]</p>\n<p><a href=\"https://theauditoronline.com/asq-excellence-roundtable-learn-to-audit-iso-90012026-with-iso-190112026/\">ASQ Excellence Roundtable: Learn to Audit ISO 9001:2026 with ISO 19011:2026</a> on <a href=\"https://theauditoronline.com\">The Auditor</a>.</p>"
   },
   {
     "source": "Legislative Analyst's Office: Recent Publications",
@@ -525,11 +511,25 @@
     "summary": "Presented to: Senate Budget and Fiscal Review Subcommittee No. 5 on Corrections, Public Safety, Judiciary, Labor and Transportation"
   },
   {
+    "source": "The Auditor",
+    "title": "Audits and the Requirements Matrix: The Foundation of Effective Compliance",
+    "link": "https://theauditoronline.com/audits-and-the-requirements-matrix/",
+    "published": "2026-10-20T06:00:32Z",
+    "summary": "<p>By Josh Casson Modern management systems are complex. Standards such as ISO 9001, ISO 14001, ISO 13485, and ISO 27001 contain many requirements that touch almost every part of an organization. Many organizations still manage these requirements through tribal knowledge, disconnected procedures, or the assumption that someone else is handling them. That may seem to [&#8230;]</p>\n<p><a href=\"https://theauditoronline.com/audits-and-the-requirements-matrix/\">Audits and the Requirements Matrix: The Foundation of Effective Compliance</a> on <a href=\"https://theauditoronline.com\">The Auditor</a>.</p>"
+  },
+  {
     "source": "Legislative Analyst's Office: Recent Publications",
     "title": "The 2026-27 California Spending Plan: Health",
     "link": "https://lao.ca.gov/Publications/Detail/5210",
     "published": "2026-10-19T00:00:00Z",
     "summary": "This post summarizes the state’s 2026-27 spending package for health. It is part of our Spending Plan series. In this post, we provide an overview of the state’s health spending package, then cover spending for Medi-Cal, the State Hospitals, Public Health, Health Care Access and Information, Health and Human Services Agency, and Covered California. Appendix tables at the end of this post summarize the major spending actions and budget solutions in the health budget."
+  },
+  {
+    "source": "The Auditor",
+    "title": "Adaptive Auditing for Supply Chains",
+    "link": "https://theauditoronline.com/adaptive-auditing-for-supply-chains/",
+    "published": "2026-10-13T21:34:21Z",
+    "summary": "<p>By Suneel Kumar The traditional oversight of supply chains relies heavily on calendar-driven audits and static, pass/fail checklists. However, when manufacturing operations face dynamic setups, short production runs, and rapid engineering changes, scheduled periodic visits often fail to catch latent process drifts. To build resilient supplier networks, quality leaders must shift from routine compliance checking [&#8230;]</p>\n<p><a href=\"https://theauditoronline.com/adaptive-auditing-for-supply-chains/\">Adaptive Auditing for Supply Chains</a> on <a href=\"https://theauditoronline.com\">The Auditor</a>.</p>"
   },
   {
     "source": "California Democratic Party",
