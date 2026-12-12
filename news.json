@@ -1,31 +1,45 @@
 [
   {
-    "source": "LegiScan Search Feed - (CA) Status:introduced AND \"veteran Benefits\" Search",
-    "title": "No Bills Found",
-    "link": "https://legiscan.com/?utm_campaign=nbf&guid=6I8u74GtYe1MGRcI9QqsSL",
-    "published": "2026-12-11T22:32:56Z",
-    "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=6I8u74GtYe1MGRcI9QqsSL\">LegiScan</a> to obtain updated and current session information."
-  },
-  {
     "source": "LegiScan Search Feed - (CA) Status:introduced AND \"California State Guard\" Search",
     "title": "No Bills Found",
     "link": "https://legiscan.com/?utm_campaign=nbf&guid=5E1Vo8aCIYFc7GKhCeYnMi",
-    "published": "2026-12-11T22:32:56Z",
+    "published": "2026-12-12T12:42:26Z",
     "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=5E1Vo8aCIYFc7GKhCeYnMi\">LegiScan</a> to obtain updated and current session information."
   },
   {
     "source": "LegiScan Search Feed - (CA) Status:introduced AND \"veteran Resource Center\" Search",
     "title": "No Bills Found",
     "link": "https://legiscan.com/?utm_campaign=nbf&guid=3eeK061Zw5lG0eCqHFpCqX",
-    "published": "2026-12-11T22:32:55Z",
+    "published": "2026-12-12T12:42:25Z",
     "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=3eeK061Zw5lG0eCqHFpCqX\">LegiScan</a> to obtain updated and current session information."
+  },
+  {
+    "source": "California Globe",
+    "title": "Why Effective Dates and ’15-Day Changes’ Matter in California Rulemaking",
+    "link": "https://californiaglobe.com/articles/why-effective-dates-and-15-day-changes-matter-in-california-rulemaking/",
+    "published": "2026-12-12T10:30:19Z",
+    "summary": "There are two procedural mechanics"
+  },
+  {
+    "source": "LegiScan Search Feed - (CA) Status:introduced AND \"veteran Benefits\" Search",
+    "title": "No Bills Found",
+    "link": "https://legiscan.com/?utm_campaign=nbf&guid=6I8u74GtYe1MGRcI9QqsSL",
+    "published": "2026-12-12T09:58:33Z",
+    "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=6I8u74GtYe1MGRcI9QqsSL\">LegiScan</a> to obtain updated and current session information."
   },
   {
     "source": "LegiScan Search Feed - (CA) Status:introduced AND \"military Spouse\" Search",
     "title": "No Bills Found",
     "link": "https://legiscan.com/?utm_campaign=nbf&guid=2qHkOhYE8AnHBUup53T3Kw",
-    "published": "2026-12-11T22:32:55Z",
+    "published": "2026-12-12T09:58:23Z",
     "summary": "Could not locate any eligible bills to be returned. This may be caused by bills from prior sessions being archived and removed from the RSS channel. Please visit <a href=\"https://legiscan.com/?utm_campaign=nbf&amp;guid=2qHkOhYE8AnHBUup53T3Kw\">LegiScan</a> to obtain updated and current session information."
+  },
+  {
+    "source": "California Globe",
+    "title": "DOJ Withdraws 1988 Memo That Forced Census to Count Illegal Aliens",
+    "link": "https://californiaglobe.com/fr/doj-withdraws-1988-memo-that-forced-census-to-count-illegal-aliens/",
+    "published": "2026-12-12T01:07:14Z",
+    "summary": "California stands to lose House seats if noncitizens are dropped from the 2030 apportionment base"
   },
   {
     "source": "California Globe",
@@ -91,20 +105,6 @@
     "summary": "<p>The Mold Conditions Awareness Tool monitors heat and humidity levels to predict mold growth.</p>\n<p>The post <a href=\"https://taskandpurpose.com/news/army-mold-warning-tool/\">Army to install $3 million worth of mold-warning tools in 100 barracks</a> appeared first on <a href=\"https://taskandpurpose.com\">Task &amp; Purpose</a>.</p>"
   },
   {
-    "source": "California Globe",
-    "title": "How Do State Courts Treat the California Codes?",
-    "link": "https://californiaglobe.com/articles/how-do-state-courts-treat-the-california-codes/",
-    "published": "2026-12-11T16:14:57Z",
-    "summary": "Although California organizes over 155,000 statutes into 29 subject-matter books, appellate courts view them as part of one continuous body of law"
-  },
-  {
-    "source": "California Globe",
-    "title": "California Courts Need the Same Scientific Standards as Our Hospitals",
-    "link": "https://californiaglobe.com/fr/california-courts-need-the-same-scientific-standards-as-our-hospitals/",
-    "published": "2026-12-11T16:00:47Z",
-    "summary": "The American Tort Reform Foundation’s 2025-2026 report ranked Los Angeles as the nation’s worst &#8216;Judicial Hellhole&#8217;"
-  },
-  {
     "source": "Capitol Weekly",
     "title": "Holiday season is make or break for California’s small businesses. Business coaching can help them through it.",
     "link": "http://capitolweekly.net/holiday-season-is-make-or-break-for-californias-small-businesses-business-coaching-can-help-them-through-it/",
@@ -131,20 +131,6 @@
     "link": "https://calmatters.org/newsletter/dangerous-drivers-dui-laws/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
     "published": "2026-12-11T14:00:00Z",
     "summary": "<figure><img alt=\"Several printed photographs of people are displayed upright on a table, with flags and a state seal visible in the background.\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"682\" src=\"https://i0.wp.com/calmatters.org/wp-content/uploads/2026/02/011226-DUI-Bills-Presser-MG-CM-08.jpg?fit=1024%2C682&amp;ssl=1\" width=\"1024\" /></figure>For another year, advocates say California will lag Mississippi when it comes to holding dangerous drivers accountable. Today we have the inside story on why most of the proposals to get those drivers off the road died in the Legislature this year. Major changes are coming to Medi-Cal in 2027, you’ll want to read Ana [&#8230;]"
-  },
-  {
-    "source": "California Political Review",
-    "title": "A polite request to ICE sparks public feud between O.C. sheriff and L.A.’s top federal prosecutor",
-    "link": "https://capoliticalreview.com/2026/12/11/a-polite-request-to-ice-sparks-public-feud-between-o-c-sheriff-and-l-a-s-top-federal-prosecutor/",
-    "published": "2026-12-11T13:30:20Z",
-    "summary": "<p>A letter from Orange County Sheriff Don Barnes to a top federal immigration official requesting that agents arrest people away from the lobby of the jailhouse irked L.A.’s top federal prosecutor. First Assistant U.S. Atty. Bill Essayli accused the Orange County Sheriff’s Department of siding with “lunatics” and wanting federal immigration officers to be assaulted [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/12/11/a-polite-request-to-ice-sparks-public-feud-between-o-c-sheriff-and-l-a-s-top-federal-prosecutor/\">Read More and Comment: A polite request to ICE sparks public feud between O.C. sheriff and L.A.’s top federal prosecutor</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/12/11/a-polite-request-to-ice-sparks-public-feud-between-o-c-sheriff-and-l-a-s-top-federal-prosecutor/\">A polite request to ICE sparks public feud between O.C. sheriff and L.A.’s top federal prosecutor</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
-  },
-  {
-    "source": "California Political Review",
-    "title": "Federal review targets California coastal program and says state agencies are hostile to oil and gas",
-    "link": "https://capoliticalreview.com/2026/12/11/federal-review-targets-california-coastal-program-and-says-state-agencies-are-hostile-to-oil-and-gas/",
-    "published": "2026-12-11T13:00:57Z",
-    "summary": "<p>Federal officials have determined that California failed to follow a coastal law by pressing for environmental conservation at the expense of energy security, recreation and affordability. The findings released late Tuesday by the National Oceanic and Atmospheric Administration are likely to escalate tensions between the Trump administration and California over offshore oil development. California agencies [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/12/11/federal-review-targets-california-coastal-program-and-says-state-agencies-are-hostile-to-oil-and-gas/\">Read More and Comment: Federal review targets California coastal program and says state agencies are hostile to oil and gas</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/12/11/federal-review-targets-california-coastal-program-and-says-state-agencies-are-hostile-to-oil-and-gas/\">Federal review targets California coastal program and says state agencies are hostile to oil and gas</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
   },
   {
     "source": "CalMatters",
@@ -196,20 +182,6 @@
     "summary": "There are 35 articles in the California Constitution. The following provides commentary regarding the specific provisions of Article VII of the California Constitution, which deal with public officers and employees in this state.<p><strong>Continue reading the full article:</strong> <a href=\"http://capitolweekly.net/23629-2/\">Capitol Weekly</a></p><span style=\"font-size: 0; color: transparent;\">Original article: http://capitolweekly.net/23629-2/</span>"
   },
   {
-    "source": "California Political Review",
-    "title": "California’s open-carry gun ban saved by appeals court, but Supreme Court awaits",
-    "link": "https://capoliticalreview.com/2026/12/10/californias-open-carry-gun-ban-saved-by-appeals-court-but-supreme-court-awaits/",
-    "published": "2026-12-10T13:30:49Z",
-    "summary": "<p>California’s ban on openly carrying firearms in most of its counties was upheld Tuesday by a federal appeals court, which said the state does not violate the Second Amendment by prohibiting open carry while allowing concealed carry of handguns by licensed gun owners. The 9-2 majority included two judges appointed by President Donald Trump. “A [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/12/10/californias-open-carry-gun-ban-saved-by-appeals-court-but-supreme-court-awaits/\">Read More and Comment: California’s open-carry gun ban saved by appeals court, but Supreme Court awaits</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/12/10/californias-open-carry-gun-ban-saved-by-appeals-court-but-supreme-court-awaits/\">California’s open-carry gun ban saved by appeals court, but Supreme Court awaits</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
-  },
-  {
-    "source": "California Political Review",
-    "title": "California motorists could pay for each mile they drive",
-    "link": "https://capoliticalreview.com/2026/12/10/california-motorists-could-pay-for-each-mile-they-drive/",
-    "published": "2026-12-10T13:00:03Z",
-    "summary": "<p>California’s gas tax has long been a political football. Motorists grumble it adds too much to the hefty price for gas in the state. Others argue the extra fee motorists pay at the pump for each gallon of fuel deepens dependence on foreign oil. There have been multiple efforts suspend or repeal it, including this [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/12/10/california-motorists-could-pay-for-each-mile-they-drive/\">Read More and Comment: California motorists could pay for each mile they drive</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/12/10/california-motorists-could-pay-for-each-mile-they-drive/\">California motorists could pay for each mile they drive</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
-  },
-  {
     "source": "Public Policy Institute of California",
     "title": "PPIC Statewide Survey: Californians and Their Economic Well-Being",
     "link": "https://www.ppic.org/publication/ppic-statewide-survey-californians-and-their-economic-well-being-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ppic-statewide-survey-californians-and-their-economic-well-being-december-2026",
@@ -243,13 +215,6 @@
     "link": "https://www.ppic.org/event/statewide-survey-californians-and-their-economic-well-being-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=statewide-survey-californians-and-their-economic-well-being-december-2026",
     "published": "2026-12-09T16:28:11Z",
     "summary": "<p><img alt=\"photo - Welder\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"1333\" src=\"https://www.ppic.org/wp-content/uploads/2024/11/welder-dark-background.jpg\" width=\"2000\" /></p>The latest PPIC survey explores Californians’ views on economic priorities for the next governor and looks at attitudes about personal finances. It also gauges opinions on job security and measures support for policies to improve worker well-being, such as funding to expand child care programs and funding for AI skills training. PPIC researcher Dean Bonner will present key findings from the survey and answer audience questions."
-  },
-  {
-    "source": "California Political Review",
-    "title": "New laws protect LA from another warehouse disaster. The rest of the state has to wait",
-    "link": "https://capoliticalreview.com/2026/12/09/new-laws-protect-la-from-another-warehouse-disaster-the-rest-of-the-state-has-to-wait/",
-    "published": "2026-12-09T13:30:00Z",
-    "summary": "<p>Welcome to CalMatters, the only nonprofit newsroom devoted solely to covering issues that affect all Californians. Sign up for WhatMatters to receive the latest news and commentary on the most important issues in the Golden State. California’s main response to the Lineage warehouse fire takes effect Jan. 1 in exactly one place: the Los Angeles neighborhood where [&#8230;]</p>\n<p><a href=\"https://capoliticalreview.com/2026/12/09/new-laws-protect-la-from-another-warehouse-disaster-the-rest-of-the-state-has-to-wait/\">Read More and Comment: New laws protect LA from another warehouse disaster. The rest of the state has to wait</a></p>\n<p>The post <a href=\"https://capoliticalreview.com/2026/12/09/new-laws-protect-la-from-another-warehouse-disaster-the-rest-of-the-state-has-to-wait/\">New laws protect LA from another warehouse disaster. The rest of the state has to wait</a> appeared first on <a href=\"https://capoliticalreview.com\">California Political Review</a>.</p>"
   },
   {
     "source": "The Official United States Marine Corps Public Website News",
@@ -698,5 +663,40 @@
     "link": "https://legiscan.com/CA/bill/AB2787/2025?utm_campaign=rss&guid=6Hs58GBG2mEDczGVGJ7SCg",
     "published": "2026-09-14T04:00:00Z",
     "summary": "An act to amend Section 675 of the Harbors and Navigation Code, to amend Sections 9853 and 9860 of the Vehicle Code, and to amend Section 10722.4 of the Water Code, relating to public resources.<br />\n<br />\n2026/09/14 Chaptered by Secretary of State - Chapter 222, Statutes of 2026."
+  },
+  {
+    "source": "California Democratic Party",
+    "title": "Statement from CADEM Chair Rusty Hicks on SCOTUS Decision Regarding Trump’s Executive Order Restricting Mail-in Voting:",
+    "link": "https://cadem.org/statement-from-cadem-chair-rusty-hicks-on-scotus-decision-regarding-trumps-executive-order-restricting-mail-in-voting/",
+    "published": "2026-08-24T22:44:08Z",
+    "summary": "<p>“Leave it to Trump’s Court to attempt to save an unpopular, unproductive president from a devastating defeat,” said Rusty Hicks, Chair of CADEM. “They know Republicans can’t win fair and square, so they’re trying to rig the game before it ever begins. It won’t work. The American People are sick and tired of billionaire giveaways, [&#8230;]</p>\n<p>The post <a href=\"https://cadem.org/statement-from-cadem-chair-rusty-hicks-on-scotus-decision-regarding-trumps-executive-order-restricting-mail-in-voting/\">Statement from CADEM Chair Rusty Hicks on SCOTUS Decision Regarding Trump’s Executive Order Restricting Mail-in Voting:</a> appeared first on <a href=\"https://cadem.org\">California Democratic Party</a>.</p>"
+  },
+  {
+    "source": "LegiScan Search Feed - DVBE OR \"disabled Veteran Business Enterprise\" Search",
+    "title": "CA SB247",
+    "link": "https://legiscan.com/CA/bill/SB247/2025?utm_campaign=rss&guid=2UEf0cKAL25POYWQxoxt99",
+    "published": "2026-08-13T04:00:00Z",
+    "summary": "An act to add Article 1.7 (commencing with Section 10117) to Chapter 1 of Part 2 of Division 2 of the Public Contract Code, relating to public contracts.<br />\n<br />\n2026/08/13 August 13 hearing: Held in committee and under submission."
+  },
+  {
+    "source": "LegiScan Search Feed - DVBE OR \"disabled Veteran Business Enterprise\" Search",
+    "title": "CA SB1044",
+    "link": "https://legiscan.com/CA/bill/SB1044/2025?utm_campaign=rss&guid=5KmpmtmeCWl8qjL0TpSna9",
+    "published": "2026-08-13T04:00:00Z",
+    "summary": "An act to amend Sections 14838.5 and 14838.64 of the Government Code, relating to public contracts.<br />\n<br />\n2026/08/13 August 13 hearing: Held in committee and under submission."
+  },
+  {
+    "source": "LegiScan Search Feed - (CA) Status:introduced AND \"National Guard\" Search",
+    "title": "CA AB2590",
+    "link": "https://legiscan.com/CA/bill/AB2590/2025?utm_campaign=rss&guid=2GSBo4ymrDsBBg0kXPJg9r",
+    "published": "2026-05-14T04:00:00Z",
+    "summary": "An act to amend Section 10230.2 of, and to add Division 9.5 (commencing with Section 9975) to, the Public Resources Code, relating to public resources, and making an appropriation therefor.<br />\n<br />\n2026/05/14 In committee: Held under submission."
+  },
+  {
+    "source": "LegiScan Search Feed - (CA) Status:introduced AND \"National Guard\" Search",
+    "title": "CA AB2370",
+    "link": "https://legiscan.com/CA/bill/AB2370/2025?utm_campaign=rss&guid=3gjVfay8bfPPOEgZJONi5T",
+    "published": "2026-05-14T04:00:00Z",
+    "summary": "An act to amend Section 15277 of the Government Code, relating to emergency services.<br />\n<br />\n2026/05/14 In committee: Held under submission."
   }
 ]
